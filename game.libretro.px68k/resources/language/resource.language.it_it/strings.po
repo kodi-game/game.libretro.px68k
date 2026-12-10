@@ -101,10 +101,6 @@ msgctxt "#30029"
 msgid "Sets the built-in menu font size"
 msgstr "Imposta la dimensione del carattere del menu integrato"
 
-msgctxt "#30030"
-msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
-msgstr "Configura la velocità della CPU. Può servire a rallentare i giochi che girano troppo veloci o ad accelerare i tempi di caricamento dei floppy."
-
 msgctxt "#30031"
 msgid "Sets the amount of RAM to be used by the system."
 msgstr "Imposta la quantità di RAM usata dal sistema."
@@ -124,14 +120,6 @@ msgstr "Abilita il MIDI software."
 msgctxt "#30035"
 msgid "Sets MIDI output type."
 msgstr "Imposta il tipo di uscita MIDI."
-
-msgctxt "#30036"
-msgid "Sets the volume of the ADPCM sound channel."
-msgstr "Imposta il volume del canale sonoro ADPCM."
-
-msgctxt "#30037"
-msgid "Sets the volume of the OPM sound channel."
-msgstr "Imposta il volume del canale sonoro OPM."
 
 msgctxt "#30038"
 msgid "Input"
@@ -1436,6 +1424,18 @@ msgstr "Disabilita il livello grafico, in genere usato per la grafica bitmap e g
 msgctxt "#30375"
 msgid "Disables the sprite and tile-based background layers, commonly used for game characters, objects, and scrolling backgrounds."
 msgstr "Disabilita i livelli di sprite e di sfondo basati su tile, comunemente usati per personaggi, oggetti e sfondi a scorrimento."
+
+#~ msgctxt "#30030"
+#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
+#~ msgstr "Configura la velocità della CPU. Può servire a rallentare i giochi che girano troppo veloci o ad accelerare i tempi di caricamento dei floppy."
+
+#~ msgctxt "#30036"
+#~ msgid "Sets the volume of the ADPCM sound channel."
+#~ msgstr "Imposta il volume del canale sonoro ADPCM."
+
+#~ msgctxt "#30037"
+#~ msgid "Sets the volume of the OPM sound channel."
+#~ msgstr "Imposta il volume del canale sonoro OPM."
 
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"

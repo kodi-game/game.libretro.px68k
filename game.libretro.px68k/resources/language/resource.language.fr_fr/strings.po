@@ -101,10 +101,6 @@ msgctxt "#30029"
 msgid "Sets the built-in menu font size"
 msgstr ""
 
-msgctxt "#30030"
-msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
-msgstr "Configurez la vitesse du processeur. Peut être utilisé pour ralentir les jeux trop rapides ou pour accélérer les temps de chargement des disquettes."
-
 msgctxt "#30031"
 msgid "Sets the amount of RAM to be used by the system."
 msgstr "Définit la quantité de RAM à utiliser par le système."
@@ -124,14 +120,6 @@ msgstr ""
 msgctxt "#30035"
 msgid "Sets MIDI output type."
 msgstr ""
-
-msgctxt "#30036"
-msgid "Sets the volume of the ADPCM sound channel."
-msgstr "Règlage du volume du canal audio ADPCM."
-
-msgctxt "#30037"
-msgid "Sets the volume of the OPM sound channel."
-msgstr "Règlage du volume du canal audio OPM."
 
 msgctxt "#30038"
 msgid "Input"
@@ -1436,6 +1424,82 @@ msgstr "TODO:"
 msgctxt "#30375"
 msgid "Disables the sprite and tile-based background layers, commonly used for game characters, objects, and scrolling backgrounds."
 msgstr "TODO:"
+
+msgctxt "#30376"
+msgid "Configure the CPU speed. Different models had different speeds. Set it to 10Mhz to slow down games that run too fast."
+msgstr "Configurez la vitesse du processeur. Peut être utilisé pour ralentir les jeux trop rapides ou pour accélérer les temps de chargement des disquettes."
+
+msgctxt "#30377"
+msgid "Volume of the ADPCM channel in percent. 100% is the default level, 200% the maximum boost. Loud passages are compressed by the limiter."
+msgstr "Volume du canal ADPCM en pourcentage. 100 % est le niveau par défaut, 200 % l'amplification maximale. Les passages forts sont compressés par le limiteur."
+
+msgctxt "#30378"
+msgid "Volume of the OPM (FM) channel in percent. 100% is the default level, 200% the maximum boost. Loud passages are compressed by the limiter."
+msgstr "Volume du canal OPM (FM) en pourcentage. 100 % est le niveau par défaut, 200 % l'amplification maximale. Les passages forts sont compressés par le limiteur."
+
+msgctxt "#30379"
+msgid "OPM Low-Pass Filter"
+msgstr "Filtre passe-bas OPM"
+
+msgctxt "#30380"
+msgid "Applies a low-pass filter (12 dB per octave) with the chosen cutoff to the OPM (FM) channel only. Takes effect immediately."
+msgstr "Applique un filtre passe-bas (12 dB par octave) à la fréquence de coupure choisie, uniquement sur le canal OPM (FM). Le changement est immédiat."
+
+msgctxt "#30381"
+msgid "disabled"
+msgstr "désactivé"
+
+msgctxt "#30382"
+msgid "16 kHz"
+msgstr ""
+
+msgctxt "#30383"
+msgid "12 kHz"
+msgstr ""
+
+msgctxt "#30384"
+msgid "8 kHz"
+msgstr ""
+
+msgctxt "#30385"
+msgid "5 kHz"
+msgstr ""
+
+msgctxt "#30386"
+msgid "Floppy Speed"
+msgstr ""
+
+msgctxt "#30387"
+msgid "Time floppy seeks and sector reads in real time, independent of the CPU Speed option, so the order and duration of loading events stay what a game expects. '1x (Real)' behaves like a real 360 rpm drive; 2x, 4x and 8x load faster while keeping that structure. 'Instant' is the legacy behaviour in which loading time only depends on the CPU speed (high CPU speeds can then break games that rely on loading being slow)."
+msgstr ""
+
+msgctxt "#30388"
+msgid "Hack: Famicom Doujin ports"
+msgstr ""
+
+msgctxt "#30389"
+msgid "Workarounds for the Famicom games ported to the X68000 by the same author (e.g. City Connection, Bomber Man, Macross). 'Auto' recognises the common port engine in memory, and some games by the CRC32 of their disk, and applies the matching hacks. 'Forced On' applies the engine hacks even without detection. See the notes in libretro.c."
+msgstr ""
+
+msgctxt "#30390"
+msgid "Auto (default)"
+msgstr ""
+
+msgctxt "#30391"
+msgid "Forced On"
+msgstr ""
+
+#~ msgctxt "#30030"
+#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
+#~ msgstr "Configurez la vitesse du processeur. Peut être utilisé pour ralentir les jeux trop rapides ou pour accélérer les temps de chargement des disquettes."
+
+#~ msgctxt "#30036"
+#~ msgid "Sets the volume of the ADPCM sound channel."
+#~ msgstr "Règlage du volume du canal audio ADPCM."
+
+#~ msgctxt "#30037"
+#~ msgid "Sets the volume of the OPM sound channel."
+#~ msgstr "Règlage du volume du canal audio OPM."
 
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"

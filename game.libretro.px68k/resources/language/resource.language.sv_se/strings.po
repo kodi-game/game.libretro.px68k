@@ -101,10 +101,6 @@ msgctxt "#30029"
 msgid "Sets the built-in menu font size"
 msgstr "Ställer in teckenstorleken i den inbyggda menyn"
 
-msgctxt "#30030"
-msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
-msgstr "Konfigurera CPU-hastigheten. Kan användas för att sakta ned spel som går för fort eller snabba upp inläsning från diskett."
-
 msgctxt "#30031"
 msgid "Sets the amount of RAM to be used by the system."
 msgstr "Ställer in mängden RAM som används av systemet."
@@ -124,14 +120,6 @@ msgstr "Aktivera programvaru-MIDI."
 msgctxt "#30035"
 msgid "Sets MIDI output type."
 msgstr "Ställer in typ av MIDI-utmatning."
-
-msgctxt "#30036"
-msgid "Sets the volume of the ADPCM sound channel."
-msgstr "Ställer in volymen för ADPCM-ljudkanalen."
-
-msgctxt "#30037"
-msgid "Sets the volume of the OPM sound channel."
-msgstr "Ställer in volymen för OPM-ljudkanalen."
 
 msgctxt "#30038"
 msgid "Input"
@@ -1436,6 +1424,18 @@ msgstr ""
 msgctxt "#30375"
 msgid "Disables the sprite and tile-based background layers, commonly used for game characters, objects, and scrolling backgrounds."
 msgstr ""
+
+#~ msgctxt "#30030"
+#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
+#~ msgstr "Konfigurera CPU-hastigheten. Kan användas för att sakta ned spel som går för fort eller snabba upp inläsning från diskett."
+
+#~ msgctxt "#30036"
+#~ msgid "Sets the volume of the ADPCM sound channel."
+#~ msgstr "Ställer in volymen för ADPCM-ljudkanalen."
+
+#~ msgctxt "#30037"
+#~ msgid "Sets the volume of the OPM sound channel."
+#~ msgstr "Ställer in volymen för OPM-ljudkanalen."
 
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"

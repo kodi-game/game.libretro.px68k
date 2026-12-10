@@ -101,10 +101,6 @@ msgctxt "#30029"
 msgid "Sets the built-in menu font size"
 msgstr "Задаёт размер шрифта встроенного меню"
 
-msgctxt "#30030"
-msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
-msgstr "Настройка скорости ЦП. Может использоваться для замедления игр, работающих слишком быстро, или для ускорения загрузки с дискет."
-
 msgctxt "#30031"
 msgid "Sets the amount of RAM to be used by the system."
 msgstr "Задаёт объём ОЗУ, используемый системой."
@@ -124,14 +120,6 @@ msgstr "Включить программный MIDI."
 msgctxt "#30035"
 msgid "Sets MIDI output type."
 msgstr "Задаёт тип вывода MIDI."
-
-msgctxt "#30036"
-msgid "Sets the volume of the ADPCM sound channel."
-msgstr "Задаёт громкость звукового канала ADPCM."
-
-msgctxt "#30037"
-msgid "Sets the volume of the OPM sound channel."
-msgstr "Задаёт громкость звукового канала OPM."
 
 msgctxt "#30038"
 msgid "Input"
@@ -1436,6 +1424,18 @@ msgstr "Отключает графический слой, обычно исп�
 msgctxt "#30375"
 msgid "Disables the sprite and tile-based background layers, commonly used for game characters, objects, and scrolling backgrounds."
 msgstr "Отключает слои спрайтов и фонов на основе тайлов, обычно используемые для игровых персонажей, объектов и прокручивающихся фонов."
+
+#~ msgctxt "#30030"
+#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
+#~ msgstr "Настройка скорости ЦП. Может использоваться для замедления игр, работающих слишком быстро, или для ускорения загрузки с дискет."
+
+#~ msgctxt "#30036"
+#~ msgid "Sets the volume of the ADPCM sound channel."
+#~ msgstr "Задаёт громкость звукового канала ADPCM."
+
+#~ msgctxt "#30037"
+#~ msgid "Sets the volume of the OPM sound channel."
+#~ msgstr "Задаёт громкость звукового канала OPM."
 
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"

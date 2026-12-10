@@ -14,7 +14,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="px68k_cpuspeed" type="string" label="30002" help="30030">
+				<setting id="px68k_cpuspeed" type="string" label="30002" help="30376">
 					<level>0</level>
 					<default>10Mhz</default>
 					<constraints>
@@ -25,17 +25,6 @@
 							<option>33Mhz (OC)</option>
 							<option>66Mhz (OC)</option>
 							<option>100Mhz (OC)</option>
-						</options>
-					</constraints>
-					<control type="list" format="string" />
-				</setting>
-				<setting id="px68k_bg_wait" type="string" label="30070" help="30071">
-					<level>0</level>
-					<default>enabled</default>
-					<constraints>
-						<options>
-							<option label="305">enabled</option>
-							<option label="13106">disabled</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />
@@ -4497,52 +4486,96 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="px68k_adpcm_vol" type="string" label="30008" help="30036">
+				<setting id="px68k_adpcm_volume" type="string" label="30008" help="30377">
 					<level>0</level>
-					<default>15</default>
+					<default>100</default>
 					<constraints>
 						<options>
-							<option>0</option>
-							<option>1</option>
-							<option>2</option>
-							<option>3</option>
-							<option>4</option>
-							<option>5</option>
-							<option>6</option>
-							<option>7</option>
-							<option>8</option>
-							<option>9</option>
-							<option>10</option>
-							<option>11</option>
-							<option>12</option>
-							<option>13</option>
-							<option>14</option>
-							<option>15</option>
+							<option label="30104">0</option>
+							<option label="30105">5</option>
+							<option label="30106">10</option>
+							<option label="30107">15</option>
+							<option label="30108">20</option>
+							<option label="30109">25</option>
+							<option label="30110">30</option>
+							<option label="30111">35</option>
+							<option label="30112">40</option>
+							<option label="30113">45</option>
+							<option label="30114">50</option>
+							<option label="30115">55</option>
+							<option label="30116">60</option>
+							<option label="30117">65</option>
+							<option label="30118">70</option>
+							<option label="30119">75</option>
+							<option label="30120">80</option>
+							<option label="30121">85</option>
+							<option label="30122">90</option>
+							<option label="30123">95</option>
+							<option label="30124">100</option>
+							<option label="30337">110</option>
+							<option label="30339">120</option>
+							<option label="30341">130</option>
+							<option label="30343">140</option>
+							<option label="30345">150</option>
+							<option label="30347">160</option>
+							<option label="30349">170</option>
+							<option label="30351">180</option>
+							<option label="30353">190</option>
+							<option label="30355">200</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="px68k_opm_vol" type="string" label="30009" help="30037">
+				<setting id="px68k_opm_volume" type="string" label="30009" help="30378">
 					<level>0</level>
-					<default>12</default>
+					<default>100</default>
 					<constraints>
 						<options>
-							<option>0</option>
-							<option>1</option>
-							<option>2</option>
-							<option>3</option>
-							<option>4</option>
-							<option>5</option>
-							<option>6</option>
-							<option>7</option>
-							<option>8</option>
-							<option>9</option>
-							<option>10</option>
-							<option>11</option>
-							<option>12</option>
-							<option>13</option>
-							<option>14</option>
-							<option>15</option>
+							<option label="30104">0</option>
+							<option label="30105">5</option>
+							<option label="30106">10</option>
+							<option label="30107">15</option>
+							<option label="30108">20</option>
+							<option label="30109">25</option>
+							<option label="30110">30</option>
+							<option label="30111">35</option>
+							<option label="30112">40</option>
+							<option label="30113">45</option>
+							<option label="30114">50</option>
+							<option label="30115">55</option>
+							<option label="30116">60</option>
+							<option label="30117">65</option>
+							<option label="30118">70</option>
+							<option label="30119">75</option>
+							<option label="30120">80</option>
+							<option label="30121">85</option>
+							<option label="30122">90</option>
+							<option label="30123">95</option>
+							<option label="30124">100</option>
+							<option label="30337">110</option>
+							<option label="30339">120</option>
+							<option label="30341">130</option>
+							<option label="30343">140</option>
+							<option label="30345">150</option>
+							<option label="30347">160</option>
+							<option label="30349">170</option>
+							<option label="30351">180</option>
+							<option label="30353">190</option>
+							<option label="30355">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="px68k_opm_lpf" type="string" label="30379" help="30380">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30381">disabled</option>
+							<option label="30382">16000</option>
+							<option label="30383">12000</option>
+							<option label="30384">8000</option>
+							<option label="30385">5000</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />
@@ -4560,6 +4593,20 @@
 							<option label="34122">Always</option>
 							<option label="30364">Boot Only</option>
 							<option label="30365">At Disk Change</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="px68k_floppy_speed" type="string" label="30386" help="30387">
+					<level>0</level>
+					<default>1x (Real)</default>
+					<constraints>
+						<options>
+							<option>1x (Real)</option>
+							<option>2x</option>
+							<option>4x</option>
+							<option>8x</option>
+							<option>Instant</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />
@@ -4658,6 +4705,29 @@
 		</category>
 		<category id="advanced" label="30051" help="30052">
 			<group id="1">
+				<setting id="px68k_bg_wait" type="string" label="30070" help="30071">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="px68k_hack_famicom" type="string" label="30388" help="30389">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30390">auto</option>
+							<option label="30127">disabled</option>
+							<option label="30391">forced_on</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 				<setting id="px68k_text_off" type="string" label="30024" help="30373">
 					<level>0</level>
 					<default>disabled</default>

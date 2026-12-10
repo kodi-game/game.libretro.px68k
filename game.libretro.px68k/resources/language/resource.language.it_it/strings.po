@@ -129,6 +129,26 @@ msgctxt "#30039"
 msgid "Change controller types and button mapping."
 msgstr "Cambia i tipi di controller e la mappatura dei pulsanti."
 
+msgctxt "#30040"
+msgid "Set the joypad type for player 1."
+msgstr ""
+
+msgctxt "#30041"
+msgid "Set the joypad type for player 2."
+msgstr ""
+
+msgctxt "#30042"
+msgid "Assigns a keyboard key to joypad's SELECT button since some games use these keys as the Start or Insert Coin buttons."
+msgstr ""
+
+msgctxt "#30043"
+msgid "Select [Mouse] or [Joypad] to control in-game mouse pointer."
+msgstr ""
+
+msgctxt "#30044"
+msgid "Swaps TRIG1 and TRIG2 buttons when a 2-button gamepad is selected."
+msgstr ""
+
 msgctxt "#30045"
 msgid "Media"
 msgstr "Media"
@@ -161,9 +181,29 @@ msgctxt "#30052"
 msgid "Change system-related advanced options for performance or aesthetics."
 msgstr "Cambia le opzioni avanzate relative al sistema per prestazioni o estetica."
 
+msgctxt "#30053"
+msgid "When set to [enabled], core runs as fast as possible. Can cause audio desync. Setting this [disabled] is recommended."
+msgstr ""
+
 msgctxt "#30054"
 msgid "Choose how many frames will be skipped to improve performance at the expense of visual smoothness."
 msgstr "Scegli quanti fotogrammi verranno saltati per migliorare le prestazioni a scapito della fluidità visiva."
+
+msgctxt "#30055"
+msgid "Prioritize reducing video latency over audio latency and/or stuttering."
+msgstr ""
+
+msgctxt "#30056"
+msgid "For compatibility with modern displays, slightly adjust frame rates reported to frontend in order to reduce the chances of audio stuttering.  Disable to use actual frame rates."
+msgstr ""
+
+msgctxt "#30057"
+msgid "Prevents audio from desynchronizing by simply discarding any audio samples generated past the requested amount per frame slice.  Forces 'No Wait Mode' to [enabled], use appropriate frontend settings to properly throttle content."
+msgstr ""
+
+msgctxt "#30058"
+msgid "TODO:"
+msgstr ""
 
 msgctxt "#30059"
 msgid "XF1"
@@ -184,6 +224,14 @@ msgstr "XF4"
 msgctxt "#30063"
 msgid "XF5"
 msgstr "XF5"
+
+msgctxt "#30064"
+msgid "OPT1"
+msgstr ""
+
+msgctxt "#30065"
+msgid "OPT2"
+msgstr ""
 
 msgctxt "#30066"
 msgid "F1"
@@ -1425,17 +1473,69 @@ msgctxt "#30375"
 msgid "Disables the sprite and tile-based background layers, commonly used for game characters, objects, and scrolling backgrounds."
 msgstr "Disabilita i livelli di sprite e di sfondo basati su tile, comunemente usati per personaggi, oggetti e sfondi a scorrimento."
 
-#~ msgctxt "#30030"
-#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
-#~ msgstr "Configura la velocità della CPU. Può servire a rallentare i giochi che girano troppo veloci o ad accelerare i tempi di caricamento dei floppy."
+msgctxt "#30376"
+msgid "Configure the CPU speed. Different models had different speeds. Set it to 10Mhz to slow down games that run too fast."
+msgstr ""
 
-#~ msgctxt "#30036"
-#~ msgid "Sets the volume of the ADPCM sound channel."
-#~ msgstr "Imposta il volume del canale sonoro ADPCM."
+msgctxt "#30377"
+msgid "Volume of the ADPCM channel in percent. 100% is the default level, 200% the maximum boost. Loud passages are compressed by the limiter."
+msgstr ""
 
-#~ msgctxt "#30037"
-#~ msgid "Sets the volume of the OPM sound channel."
-#~ msgstr "Imposta il volume del canale sonoro OPM."
+msgctxt "#30378"
+msgid "Volume of the OPM (FM) channel in percent. 100% is the default level, 200% the maximum boost. Loud passages are compressed by the limiter."
+msgstr ""
+
+msgctxt "#30379"
+msgid "OPM Low-Pass Filter"
+msgstr ""
+
+msgctxt "#30380"
+msgid "Applies a low-pass filter (12 dB per octave) with the chosen cutoff to the OPM (FM) channel only. Takes effect immediately."
+msgstr ""
+
+msgctxt "#30381"
+msgid "disabled"
+msgstr ""
+
+msgctxt "#30382"
+msgid "16 kHz"
+msgstr ""
+
+msgctxt "#30383"
+msgid "12 kHz"
+msgstr ""
+
+msgctxt "#30384"
+msgid "8 kHz"
+msgstr ""
+
+msgctxt "#30385"
+msgid "5 kHz"
+msgstr ""
+
+msgctxt "#30386"
+msgid "Floppy Speed"
+msgstr ""
+
+msgctxt "#30387"
+msgid "Time floppy seeks and sector reads in real time, independent of the CPU Speed option, so the order and duration of loading events stay what a game expects. '1x (Real)' behaves like a real 360 rpm drive; 2x, 4x and 8x load faster while keeping that structure. 'Instant' is the legacy behaviour in which loading time only depends on the CPU speed (high CPU speeds can then break games that rely on loading being slow)."
+msgstr ""
+
+msgctxt "#30388"
+msgid "Hack: Famicom Doujin ports"
+msgstr ""
+
+msgctxt "#30389"
+msgid "Workarounds for the Famicom games ported to the X68000 by the same author (e.g. City Connection, Bomber Man, Macross). 'Auto' recognises the common port engine in memory, and some games by the CRC32 of their disk, and applies the matching hacks. 'Forced On' applies the engine hacks even without detection. See the notes in libretro.c."
+msgstr ""
+
+msgctxt "#30390"
+msgid "Auto (default)"
+msgstr ""
+
+msgctxt "#30391"
+msgid "Forced On"
+msgstr ""
 
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"
@@ -1472,6 +1572,18 @@ msgstr "Disabilita i livelli di sprite e di sfondo basati su tile, comunemente u
 #~ msgctxt "#30020"
 #~ msgid "Audio Desync Hack"
 #~ msgstr "Hack desincronizzazione audio"
+
+#~ msgctxt "#30030"
+#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
+#~ msgstr "Configura la velocità della CPU. Può servire a rallentare i giochi che girano troppo veloci o ad accelerare i tempi di caricamento dei floppy."
+
+#~ msgctxt "#30036"
+#~ msgid "Sets the volume of the ADPCM sound channel."
+#~ msgstr "Imposta il volume del canale sonoro ADPCM."
+
+#~ msgctxt "#30037"
+#~ msgid "Sets the volume of the OPM sound channel."
+#~ msgstr "Imposta il volume del canale sonoro OPM."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

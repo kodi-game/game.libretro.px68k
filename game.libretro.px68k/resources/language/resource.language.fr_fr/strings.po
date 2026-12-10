@@ -1489,18 +1489,6 @@ msgctxt "#30391"
 msgid "Forced On"
 msgstr ""
 
-#~ msgctxt "#30030"
-#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
-#~ msgstr "Configurez la vitesse du processeur. Peut être utilisé pour ralentir les jeux trop rapides ou pour accélérer les temps de chargement des disquettes."
-
-#~ msgctxt "#30036"
-#~ msgid "Sets the volume of the ADPCM sound channel."
-#~ msgstr "Règlage du volume du canal audio ADPCM."
-
-#~ msgctxt "#30037"
-#~ msgid "Sets the volume of the OPM sound channel."
-#~ msgstr "Règlage du volume du canal audio OPM."
-
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"
 #~ msgstr "Utiliser l'analogique"
@@ -1536,6 +1524,18 @@ msgstr ""
 #~ msgctxt "#30020"
 #~ msgid "Audio Desync Hack"
 #~ msgstr "Hack de désynchronisation de l'audio"
+
+#~ msgctxt "#30030"
+#~ msgid "Configure the CPU speed. Can be used to slow down games that run too fast or to speed up floppy loading times."
+#~ msgstr "Configurez la vitesse du processeur. Peut être utilisé pour ralentir les jeux trop rapides ou pour accélérer les temps de chargement des disquettes."
+
+#~ msgctxt "#30036"
+#~ msgid "Sets the volume of the ADPCM sound channel."
+#~ msgstr "Règlage du volume du canal audio ADPCM."
+
+#~ msgctxt "#30037"
+#~ msgid "Sets the volume of the OPM sound channel."
+#~ msgstr "Règlage du volume du canal audio OPM."
 
 #~ msgctxt "#30040"
 #~ msgid "Set the joypad type for player 1."
@@ -1576,15 +1576,3 @@ msgstr ""
 #~ msgctxt "#30000"
 #~ msgid "Settings"
 #~ msgstr "Paramètres"
-
-#~ msgctxt "#30058"
-#~ msgid "TODO:"
-#~ msgstr ""
-
-#~ msgctxt "#30064"
-#~ msgid "OPT1"
-#~ msgstr ""
-
-#~ msgctxt "#30065"
-#~ msgid "OPT2"
-#~ msgstr ""

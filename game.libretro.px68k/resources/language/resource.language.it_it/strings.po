@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: game.libretro.px68k\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-09-01 13:05i\n"
-"PO-Revision-Date: 2026-12-11 02:19+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
+"PO-Revision-Date: 2026-12-15 11:53+0000\n"
+"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-px68k/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Sharp - X68000 (PX68k)"
@@ -59,7 +59,7 @@ msgstr "Salva percorsi HDD"
 
 msgctxt "#30013"
 msgid "Rumble on FDD Reads"
-msgstr "Vibrazione durante letture FDD"
+msgstr "Vibrazione durante le letture FDD"
 
 msgctxt "#30017"
 msgid "Frames Skip"
@@ -131,23 +131,23 @@ msgstr "Cambia i tipi di controller e la mappatura dei pulsanti."
 
 msgctxt "#30040"
 msgid "Set the joypad type for player 1."
-msgstr ""
+msgstr "Imposta il tipo di joypad per il giocatore 1."
 
 msgctxt "#30041"
 msgid "Set the joypad type for player 2."
-msgstr ""
+msgstr "Imposta il tipo di joypad per il giocatore 2."
 
 msgctxt "#30042"
 msgid "Assigns a keyboard key to joypad's SELECT button since some games use these keys as the Start or Insert Coin buttons."
-msgstr ""
+msgstr "Assegna un tasto della tastiera al pulsante SELECT del joypad, poiché alcuni giochi usano questi tasti come pulsanti Start o Inserisci moneta."
 
 msgctxt "#30043"
 msgid "Select [Mouse] or [Joypad] to control in-game mouse pointer."
-msgstr ""
+msgstr "Seleziona [Mouse] o [Joypad] per controllare il puntatore del mouse nel gioco."
 
 msgctxt "#30044"
 msgid "Swaps TRIG1 and TRIG2 buttons when a 2-button gamepad is selected."
-msgstr ""
+msgstr "Scambia i pulsanti TRIG1 e TRIG2 quando è selezionato un gamepad a 2 pulsanti."
 
 msgctxt "#30045"
 msgid "Media"
@@ -167,7 +167,7 @@ msgstr "Se abilitata, l'ultimo percorso fdd caricato viene salvato per ogni unit
 
 msgctxt "#30049"
 msgid "When enabled, last loaded hdd path will be saved for each drive and then auto-loaded on startup. When disabled, HDDx starts empty."
-msgstr "Se abilitata, l'ultimo percorso hdd caricato viene salvato per ogni unità e caricato automaticamente all'avvio. Se disabilitata, HDDx parte vuoto."
+msgstr "Se abilitata, l'ultimo percorso hdd caricato viene salvato per ogni unità e caricato automaticamente all'avvio. Se disabilitata, HDDx parte vuota."
 
 msgctxt "#30050"
 msgid "Produces rumble effect on supported devices when reading from floppy disks."
@@ -183,7 +183,7 @@ msgstr "Cambia le opzioni avanzate relative al sistema per prestazioni o estetic
 
 msgctxt "#30053"
 msgid "When set to [enabled], core runs as fast as possible. Can cause audio desync. Setting this [disabled] is recommended."
-msgstr ""
+msgstr "Se impostata su [abilitato], il core viene eseguito alla massima velocità possibile. Può causare desincronizzazione dell'audio. Si consiglia di impostarla su [disabilitato]."
 
 msgctxt "#30054"
 msgid "Choose how many frames will be skipped to improve performance at the expense of visual smoothness."
@@ -191,19 +191,19 @@ msgstr "Scegli quanti fotogrammi verranno saltati per migliorare le prestazioni 
 
 msgctxt "#30055"
 msgid "Prioritize reducing video latency over audio latency and/or stuttering."
-msgstr ""
+msgstr "Dà priorità alla riduzione della latenza video rispetto alla latenza audio e/o agli scatti."
 
 msgctxt "#30056"
 msgid "For compatibility with modern displays, slightly adjust frame rates reported to frontend in order to reduce the chances of audio stuttering.  Disable to use actual frame rates."
-msgstr ""
+msgstr "Per la compatibilità con gli schermi moderni, regola leggermente la frequenza dei fotogrammi comunicata al frontend per ridurre le probabilità di scatti dell'audio.  Disabilita per usare la frequenza dei fotogrammi effettiva."
 
 msgctxt "#30057"
 msgid "Prevents audio from desynchronizing by simply discarding any audio samples generated past the requested amount per frame slice.  Forces 'No Wait Mode' to [enabled], use appropriate frontend settings to properly throttle content."
-msgstr ""
+msgstr "Impedisce la desincronizzazione dell'audio scartando semplicemente tutti i campioni audio generati oltre la quantità richiesta per ogni porzione di fotogramma.  Forza 'Modalità senza attesa' su [abilitato], usa le impostazioni appropriate del frontend per regolare correttamente la velocità dei contenuti."
 
 msgctxt "#30058"
 msgid "TODO:"
-msgstr ""
+msgstr "DA FARE:"
 
 msgctxt "#30059"
 msgid "XF1"
@@ -227,11 +227,11 @@ msgstr "XF5"
 
 msgctxt "#30064"
 msgid "OPT1"
-msgstr ""
+msgstr "OPT1"
 
 msgctxt "#30065"
 msgid "OPT2"
-msgstr ""
+msgstr "OPT2"
 
 msgctxt "#30066"
 msgid "F1"
@@ -295,7 +295,7 @@ msgstr "Joy2Mouse"
 
 msgctxt "#30081"
 msgid "Adds P1 D-pad and left analog stick mouse movement. Assign Mouse Btn1 and Mouse Btn2 to P1 Joy2Key inputs to use them as mouse clicks."
-msgstr "Aggiunge il movimento del mouse tramite il D-pad e lo levetta analogica sinistro del P1. Assegna Mouse Btn1 e Mouse Btn2 agli input Joy2Key del P1 per usarli come clic del mouse."
+msgstr "Aggiunge il movimento del mouse tramite il D-pad e la levetta analogica sinistra del P1. Assegna Mouse Btn1 e Mouse Btn2 agli input Joy2Key del P1 per usarli come clic del mouse."
 
 msgctxt "#30082"
 msgid "Joy2Mouse Analog speed"
@@ -303,7 +303,7 @@ msgstr "Velocità analogica Joy2Mouse"
 
 msgctxt "#30083"
 msgid "Maximum mouse movement speed for the left analog stick, in mouse units per frame."
-msgstr "Velocità massima di movimento del mouse per lo levetta analogica sinistro, in unità del mouse per fotogramma."
+msgstr "Velocità massima di movimento del mouse per la levetta analogica sinistra, in unità del mouse per fotogramma."
 
 msgctxt "#30084"
 msgid "Joy2Mouse Analog deadzone"
@@ -311,7 +311,7 @@ msgstr "Zona morta analogica Joy2Mouse"
 
 msgctxt "#30085"
 msgid "Analog stick deadzone percentage. Increase this if the mouse pointer drifts when the stick is released."
-msgstr "Percentuale di zona morta dello levetta analogica. Aumentala se il puntatore del mouse si sposta da solo quando lo stick è rilasciato."
+msgstr "Percentuale di zona morta della levetta analogica. Aumentala se il puntatore del mouse si sposta da solo quando lo stick è rilasciato."
 
 msgctxt "#30086"
 msgid "Joy2Mouse Digital speed"
@@ -735,7 +735,7 @@ msgstr "Pulsante 2 del mouse"
 
 msgctxt "#30191"
 msgid "Escape"
-msgstr "Esci"
+msgstr "Esc"
 
 msgctxt "#30192"
 msgid "1"
@@ -1399,7 +1399,7 @@ msgstr "Ripristino MIDI al caricamento dello stato"
 
 msgctxt "#30357"
 msgid "When a state is loaded, the MIDI synthesizer still holds whatever it was last sent. Choose what to restore so the music sounds as it did when the state was saved. 'Synth Setup' re-sends the sound standard (LA/GM/GS/XG), SysEx parameters and each channel's bank, program, volume, pan, effects and pitch bend. 'Setup And Output' also switches back to the selected internal synthesizer or external MIDI output that was in use at the time, when available. Has no effect on Run-Ahead."
-msgstr "Quando viene caricato uno stato, il sintetizzatore MIDI conserva ancora ciò che gli è stato inviato per ultimo. Scegli che cosa ripristinare perché LA musica suoni come quando lo stato è stato salvato. 'Configurazione del sintetizzatore' reinvia lo standard sonoro (LA/GM/GS/XG), i parametri SysEx e, per ogni canale, banco, programma, volume, pan, effetti e pitch bend. 'Configurazione e uscita' ripristina anche il sintetizzatore interno selezionato o l'uscita MIDI esterna in uso in quel momento, quando disponibile. Nessun effetto sul run-Ahead."
+msgstr "Quando viene caricato uno stato, il sintetizzatore MIDI conserva ancora ciò che gli è stato inviato per ultimo. Scegli che cosa ripristinare perché la musica suoni come quando lo stato è stato salvato. 'Configurazione del sintetizzatore' reinvia lo standard sonoro (LA/GM/GS/XG), i parametri SysEx e, per ogni canale, banco, programma, volume, pan, effetti e pitch bend. 'Configurazione e uscita' ripristina anche il sintetizzatore interno selezionato o l'uscita MIDI esterna in uso in quel momento, quando disponibile. Nessun effetto sul Run-Ahead."
 
 msgctxt "#30358"
 msgid "Synth Setup"
@@ -1475,23 +1475,23 @@ msgstr "Disabilita i livelli di sprite e di sfondo basati su tile, comunemente u
 
 msgctxt "#30376"
 msgid "Configure the CPU speed. Different models had different speeds. Set it to 10Mhz to slow down games that run too fast."
-msgstr ""
+msgstr "Configura la velocità della CPU. Modelli diversi avevano velocità diverse. Impostala a 10Mhz per rallentare i giochi che girano troppo veloci."
 
 msgctxt "#30377"
 msgid "Volume of the ADPCM channel in percent. 100% is the default level, 200% the maximum boost. Loud passages are compressed by the limiter."
-msgstr ""
+msgstr "Volume del canale ADPCM in percentuale. 100% è il livello predefinito, 200% è l'amplificazione massima. I passaggi forti vengono compressi dal limitatore."
 
 msgctxt "#30378"
 msgid "Volume of the OPM (FM) channel in percent. 100% is the default level, 200% the maximum boost. Loud passages are compressed by the limiter."
-msgstr ""
+msgstr "Volume del canale OPM (FM) in percentuale. 100% è il livello predefinito, 200% è l'amplificazione massima. I passaggi forti vengono compressi dal limitatore."
 
 msgctxt "#30379"
 msgid "OPM Low-Pass Filter"
-msgstr ""
+msgstr "Filtro passa-basso OPM"
 
 msgctxt "#30380"
 msgid "Applies a low-pass filter (12 dB per octave) with the chosen cutoff to the OPM (FM) channel only. Takes effect immediately."
-msgstr ""
+msgstr "Applica un filtro passa-basso (12 dB per ottava) con la frequenza di taglio scelta solo al canale OPM (FM). Ha effetto immediato."
 
 msgctxt "#30381"
 msgid "disabled"
@@ -1499,19 +1499,19 @@ msgstr "disabilitato"
 
 msgctxt "#30382"
 msgid "16 kHz"
-msgstr ""
+msgstr "16 kHz"
 
 msgctxt "#30383"
 msgid "12 kHz"
-msgstr ""
+msgstr "12 kHz"
 
 msgctxt "#30384"
 msgid "8 kHz"
-msgstr ""
+msgstr "8 kHz"
 
 msgctxt "#30385"
 msgid "5 kHz"
-msgstr ""
+msgstr "5 kHz"
 
 msgctxt "#30386"
 msgid "Floppy Speed"
@@ -1519,15 +1519,15 @@ msgstr "Velocità floppy"
 
 msgctxt "#30387"
 msgid "Time floppy seeks and sector reads in real time, independent of the CPU Speed option, so the order and duration of loading events stay what a game expects. '1x (Real)' behaves like a real 360 rpm drive; 2x, 4x and 8x load faster while keeping that structure. 'Instant' is the legacy behaviour in which loading time only depends on the CPU speed (high CPU speeds can then break games that rely on loading being slow)."
-msgstr ""
+msgstr "Cronometra in tempo reale le ricerche del floppy e le letture dei settori, indipendentemente dall'opzione Velocità CPU, in modo che l'ordine e la durata degli eventi di caricamento restino quelli che un gioco si aspetta. '1x (Real)' si comporta come una vera unità a 360 giri/min; 2x, 4x e 8x caricano più velocemente mantenendo quella struttura. 'Instant' è il comportamento legacy in cui il tempo di caricamento dipende solo dalla velocità della CPU (velocità elevate della CPU possono quindi rovinare i giochi che si basano su un caricamento lento)."
 
 msgctxt "#30388"
 msgid "Hack: Famicom Doujin ports"
-msgstr ""
+msgstr "Hack: porting Doujin di Famicom"
 
 msgctxt "#30389"
 msgid "Workarounds for the Famicom games ported to the X68000 by the same author (e.g. City Connection, Bomber Man, Macross). 'Auto' recognises the common port engine in memory, and some games by the CRC32 of their disk, and applies the matching hacks. 'Forced On' applies the engine hacks even without detection. See the notes in libretro.c."
-msgstr ""
+msgstr "Soluzioni alternative per i giochi Famicom portati su X68000 dallo stesso autore (ad es. City Connection, Bomber Man, Macross). 'Auto' riconosce in memoria il motore di porting comune e alcuni giochi tramite il CRC32 del loro disco, e applica gli hack corrispondenti. 'Forzato attivo' applica gli hack del motore anche senza rilevamento. Vedi le note in libretro.c."
 
 msgctxt "#30390"
 msgid "Auto (default)"
@@ -1535,7 +1535,7 @@ msgstr "Auto (predefinito)"
 
 msgctxt "#30391"
 msgid "Forced On"
-msgstr ""
+msgstr "Forzato attivo"
 
 #~ msgctxt "#30004"
 #~ msgid "Use Analog"

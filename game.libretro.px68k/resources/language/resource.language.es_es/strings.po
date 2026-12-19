@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.px68k\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-09-01 13:05i\n"
-"PO-Revision-Date: 2026-12-16 21:23+0000\n"
+"PO-Revision-Date: 2026-12-19 10:06+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-px68k/es_es/>\n"
 "Language: es_es\n"
@@ -155,7 +155,7 @@ msgstr "Contenido"
 
 msgctxt "#30046"
 msgid "Change floppy disk media swapping options."
-msgstr "Cambia las opciones de cambio de disquetes."
+msgstr "Cambia las opciones de intercambio de contenido en disquete."
 
 msgctxt "#30047"
 msgid "By default using the native Disk Swap interface within RetroArch's menu will swap the disk in drive FDD1. Change this option to swap disks in drive FDD0."
@@ -187,7 +187,7 @@ msgstr "Si se configura como [activado], el núcleo funciona lo más rápido pos
 
 msgctxt "#30054"
 msgid "Choose how many frames will be skipped to improve performance at the expense of visual smoothness."
-msgstr "Elige cuántos fotogramas se omiten para mejorar el rendimiento a costa de la fluidez visual."
+msgstr "Permite elegir cuántos fotogramas se omiten para mejorar el rendimiento a costa de la fluidez visual."
 
 msgctxt "#30055"
 msgid "Prioritize reducing video latency over audio latency and/or stuttering."
@@ -367,7 +367,7 @@ msgstr "Disposición del Teclado OSD"
 
 msgctxt "#30099"
 msgid "Choose how the game is displayed while the OSD keyboard is open."
-msgstr "Elige cómo se muestra el juego mientras el teclado OSD está abierto."
+msgstr "Permite elegir cómo se muestra el juego mientras el teclado OSD está abierto."
 
 msgctxt "#30100"
 msgid "Game above keyboard"
